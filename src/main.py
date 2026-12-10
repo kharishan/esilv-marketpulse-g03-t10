@@ -1,19 +1,18 @@
-from pathlib import Path
 import csv
 import json
 import sys
+from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from src.analytics import (
     align_series,
-    calculate_period_return,
     calculate_base_100,
+    calculate_period_return,
     calculate_relative_performance,
 )
-from src.providers.yahoo_provider import fetch_yahoo_prices
 from src.providers.bloomberg_provider import ACCESS_MODE, fetch_bloomberg_prices
-
+from src.providers.yahoo_provider import fetch_yahoo_prices
 
 DATA_DIR = Path("data/sample")
 

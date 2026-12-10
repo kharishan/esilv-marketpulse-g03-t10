@@ -4,6 +4,7 @@
 def index_by_date(prices):
     return {row["date"]: row for row in prices}
 
+
 def align_series(inst_prices, benchmark_prices):
     inst_by_date = index_by_date(inst_prices)
     benchmark_by_date = index_by_date(benchmark_prices)
