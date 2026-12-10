@@ -51,5 +51,7 @@ def calculate_relative_performance(instrument_return, benchmark_return):
 
 
 def calculate_average_close(prices):
+    if not prices:
+        raise ValueError("Cannot compute an average on an empty series")
     closes = [float(row["close"]) for row in prices]
     return sum(closes) / len(closes)

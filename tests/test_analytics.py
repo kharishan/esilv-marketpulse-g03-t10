@@ -34,3 +34,8 @@ def test_period_return_empty_raises():
 def test_average_close():
     prices = [{"close": 100.0}, {"close": 110.0}]
     assert calculate_average_close(prices) == 105.0
+
+
+def test_average_close_empty_raises():
+    with pytest.raises(ValueError):
+        calculate_average_close([])
