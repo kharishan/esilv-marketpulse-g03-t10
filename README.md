@@ -166,3 +166,9 @@ No password, API key, token, SSH key or Bloomberg credential is committed to thi
 **Course:** MESIFI472326 - Python, Git, Linux  
 **School:** ESILV - A4  
 **Use case:** MarketPulse - Multi-Source Financial Market Data Dashboard
+## CI
+
+Each pull request runs two jobs from `.github/workflows/ci.yml`: `lint` (ruff) then `test` (pytest).
+`main` is protected, a PR can only be merged when both are green.
+After a merge, `.github/workflows/release.yml` runs the CI again and `scripts/next_version.sh`
+creates the next tag from the commit message (`feat:` = minor, `fix:` = patch, `docs:`/`ci:`/`test:` = no tag).
