@@ -48,3 +48,8 @@ def calculate_base_100(prices):
 
 def calculate_relative_performance(instrument_return, benchmark_return):
     return instrument_return - benchmark_return
+
+
+def calculate_average_close(prices):
+    closes = [float(row["close"]) for row in prices]
+    return sum(closes) / len(closes)
