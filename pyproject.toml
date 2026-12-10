@@ -4,7 +4,6 @@ pythonpath = ["src"]
 [tool.ruff]
 line-length = 100
 target-version = "py312"
-extend-exclude = ["labs", "docs", "notebooks", "readiness"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
