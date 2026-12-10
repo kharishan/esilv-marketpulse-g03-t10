@@ -1,4 +1,3 @@
-import os
 """MarketPulse analytics: pure functions for comparison"""
 
 
